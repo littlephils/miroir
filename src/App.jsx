@@ -1,4 +1,5 @@
 import { useState, useRef, useCallback } from 'react'
+import { Analytics } from '@vercel/analytics/react'
 import './index.css'
 
 async function analyzeImage(base64, mediaType) {
@@ -335,6 +336,7 @@ export default function App() {
           onClose={() => setShowCamera(false)}
         />
       )}
+      <Analytics />
     </div>
   )
 }
